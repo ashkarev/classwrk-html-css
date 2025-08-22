@@ -1,0 +1,139 @@
+*{
+    padding: 0;
+   margin: 0;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+}
+nav i{
+    margin-top: 20px;
+}
+#home{
+    /* height: 100vh; */
+    margin-top: 30px;
+}
+.four{
+    height: 250px;
+    width: 250px;
+}
+.one{
+    width: 100%;
+}
+.first-four{
+    display: flex;
+    justify-content: space-evenly;
+}
+ .four h3,p{
+    text-align: center;
+ }
+ .last-four{
+    height: 30px;
+    width: 250px;
+    margin-top: 300px;
+ }
+ .two{
+    width: 100%;
+ }
+ .second-line{
+    display: flex;
+    justify-content: space-evenly;
+ }
+.last-four h3,p{
+    text-align: center;
+  
+}
+.section-end{
+    display: flex;
+    justify-content: center;
+    margin-top: 550px;
+   
+}
+button{
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid rgb(244, 241, 241);
+}
+.section-end i{
+   margin-top: 10px;
+}
+ i:hover{
+    background-color: black;
+    color: whitesmoke;
+    margin-top: 10px;
+}
+ button:hover{
+    color: whitesmoke;
+    background-color: black;
+}
+.heading{
+    margin-top: 50px;
+    text-align: center;
+}
+.man-img{
+   margin-left: 300px;
+   margin-top: 50px;
+}
+.bal-wrt{
+    text-align: center;
+    margin: 50px;
+}
+.bal-wrt h3{
+    margin-bottom: 30px;
+}
+#spn{
+    margin-top: 500px;
+}
+.last-wrt{
+    display: flex;
+    flex-direction: column;
+}
+.last-img{
+    width: 100px;
+    height: 50px;
+    margin-top: 50px;
+
+}
+.last-img img{
+    width: 60%;
+   
+}
+.box{
+    display: flex;
+    flex-direction: column;
+}
+.footer-section{
+    display: flex;
+    justify-content: space-between;
+}
+.last-img img{
+    margin-left: 10px;
+    
+}
+.last-img h4{
+    margin-left: 100px;
+    margin-top: -50px;
+}
+.last-imgt{
+     width: 100px;
+    height: 50px;
+
+}
+.boxP{
+    margin-left: 10px;
+}
+#lastimage{
+    margin-top: 50px;
+}
+.last-wrt3 button{
+    margin: 10px;
+    background-color: gray;
+    color: aliceblue;
+     font-size: 10px;
+}
+#btm{
+    font-size: 20px;
+    background-color: black;
+}
