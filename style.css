@@ -86,54 +86,49 @@ button{
 #spn{
     margin-top: 500px;
 }
-.last-wrt{
-    display: flex;
-    flex-direction: column;
-}
 .last-img{
-    width: 100px;
-    height: 50px;
-    margin-top: 50px;
-
-}
-.last-img img{
-    width: 60%;
+    height: 70px;
+    width: 70px;
+    margin-top: 60px;
    
+    margin-right: 250px;
+}
+.last-image{
+    width: 100%;
+}
+
+.footer-section{
+   display: grid;
+   grid-template-columns: auto auto auto;
+   margin-left: 30px;
+}
+ .last-wrt span{
+    margin-top: 500px;
 }
 .box{
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    align-items: start;
+ 
 }
-.footer-section{
-    display: flex;
-    justify-content: space-between;
-}
-.last-img img{
-    margin-left: 10px;
-    
-}
-.last-img h4{
-    margin-left: 100px;
-    margin-top: -50px;
-}
-.last-imgt{
-     width: 100px;
-    height: 50px;
+.last-wrt3{
+   display: grid;
 
-}
-.boxP{
-    margin-left: 10px;
-}
-#lastimage{
-    margin-top: 50px;
+   grid-template-columns: auto auto auto auto auto auto ;
 }
 .last-wrt3 button{
-    margin: 10px;
-    background-color: gray;
-    color: aliceblue;
-     font-size: 10px;
+    font-size: 10px;
+    
 }
-#btm{
-    font-size: 20px;
-    background-color: black;
+.last-image{
+    margin-left: -90px;
+    margin-top: 30px;
+}
+.wrt{
+    margin-left: 30px;
+    margin-top: -90px;
+}
+.final{
+    width:30px;
+    align-items: center;
 }
